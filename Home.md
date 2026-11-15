@@ -4,5 +4,5 @@
 
 ## Навигация
 - [Персонажи](./characters.md)
-- [Хронология](./timeline.md)
 - [Организации](./Organizations.md)
+- [Хронология](./timeline.md)

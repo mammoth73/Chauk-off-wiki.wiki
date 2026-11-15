@@ -1,1 +1,1 @@
--[Сэрхио (Серджо) Гапуни Заяц](./Sergio (Sergio) Gapuni the Hare.md)
+- [Сэрхио (Серджо) Гапуни Заяц](./characters.md)

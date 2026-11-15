@@ -1,9 +1,4 @@
----
-layout: default
-title: "Сэрхио (Сердю) Галуни"
-permalink: /characters/sergio-galuni/
-nav_order: 1
----
+
 
 # Сэрхио (Сердю) Галуни
 

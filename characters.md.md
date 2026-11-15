@@ -1,5 +1,4 @@
-characters.md
-
+- characters.md
 # Сэрхио (Сердю) Галуни
 
 **ID:** HERO-01  

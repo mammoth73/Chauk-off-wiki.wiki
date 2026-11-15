@@ -5,4 +5,4 @@
 ## Навигация
 - [Персонажи](./characters/sergio-galuni.md)
 - [Хронология](./timeline.md)
-- [Организации] (./Organizations.md)
+- [Организации](./Organizations.md)
